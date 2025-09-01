@@ -208,6 +208,30 @@ slack-attendance-gas/
 └── troubleshooting.md        # トラブルシューティングガイド
 ```
 
+## 🔒 セキュリティ
+
+### ⚠️ 重要な注意事項
+- **実際のSlack APIトークンやスプレッドシートIDをGitリポジトリにコミットしないでください**
+- コード内では必ずプレースホルダー値（`YOUR_SLACK_BOT_TOKEN`など）を使用してください
+- 詳細は [SECURITY.md](SECURITY.md) を参照してください
+
+### 機密情報の管理
+- `env.example` ファイルを参考に設定してください
+- 個人設定ファイルは `.gitignore` で除外されています
+- プロパティサービスの使用も推奨されます
+
+## 📁 ファイル構成
+
+```
+slack-attendance-gas/
+├── Code.gs                    # メインのGASコード
+├── README.md                  # このファイル
+├── SECURITY.md               # セキュリティガイド
+├── env.example               # 環境変数テンプレート
+├── package.json              # プロジェクト設定
+└── .gitignore                # Git除外設定
+```
+
 ## 🤝 サポート
 
 エラーが発生した場合や不明な点がある場合は、以下を確認してください：

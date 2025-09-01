@@ -1,0 +1,27 @@
+# 機密情報を含むファイル
+.env
+.env.local
+config.json
+secrets.json
+
+# 個人設定ファイル
+Code_personal.gs
+*_personal.gs
+
+# ログファイル
+*.log
+logs/
+
+# OS固有ファイル
+.DS_Store
+Thumbs.db
+
+# エディタ固有ファイル
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 一時ファイル
+*.tmp
+*.temp

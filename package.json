@@ -1,0 +1,38 @@
+{
+  "name": "slack-attendance-gas",
+  "version": "1.0.0",
+  "description": "Google Apps Script × Slack連携 勤怠記録システム",
+  "main": "Code.gs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "google-apps-script",
+    "slack",
+    "attendance",
+    "automation",
+    "spreadsheet",
+    "gas"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/slack-attendance-gas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/slack-attendance-gas/issues"
+  },
+  "homepage": "https://github.com/yourusername/slack-attendance-gas#readme",
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "Code.gs",
+    "README.md",
+    "setup-guide.md",
+    "troubleshooting.md"
+  ]
+}
